@@ -1,0 +1,4 @@
+/home/guillermo/Documentos/Api Manager/servicio/src/main/java/com/chakray/servicio/ServicioApplication.java
+/home/guillermo/Documentos/Api Manager/servicio/src/main/java/com/chakray/servicio/config/OpenApiConfig.java
+/home/guillermo/Documentos/Api Manager/servicio/src/main/java/com/chakray/servicio/controller/HealthController.java
+/home/guillermo/Documentos/Api Manager/servicio/src/main/java/com/chakray/servicio/dto/response/HealthResponse.java

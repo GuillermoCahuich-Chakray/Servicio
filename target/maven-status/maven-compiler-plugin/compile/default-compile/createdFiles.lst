@@ -1,0 +1,4 @@
+com/chakray/servicio/ServicioApplication.class
+com/chakray/servicio/config/OpenApiConfig.class
+com/chakray/servicio/dto/response/HealthResponse.class
+com/chakray/servicio/controller/HealthController.class
